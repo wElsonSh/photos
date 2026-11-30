@@ -15,3 +15,5 @@ build/
 # Логи и системные файлы
 *.log
 .DS_Store
+
+.idea
